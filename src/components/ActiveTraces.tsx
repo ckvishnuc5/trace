@@ -27,7 +27,7 @@ export function ActiveTraces() {
 
   const getConsoleLink = (trace: ActiveTrace) => {
     const project = connection?.project || trace.organization;
-    return `https://console.cloud.google.com/apigee/proxies/${encodeURIComponent(trace.proxy)}/trace?project=${encodeURIComponent(project)}&environment=${encodeURIComponent(trace.environment)}&revision=${encodeURIComponent(trace.revision)}`;
+    return `https://console.cloud.google.com/apigee/proxies/${encodeURIComponent(trace.proxy)}/debug?project=${encodeURIComponent(project)}&environment=${encodeURIComponent(trace.environment)}&revision=${encodeURIComponent(trace.revision)}`;
   };
 
   if (activeTraces.length === 0) {
